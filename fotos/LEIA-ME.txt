@@ -1,0 +1,1 @@
+Coloque aqui as fotos de cada ano (ex.: 2024-1.jpg) e referencie em js/config.js.

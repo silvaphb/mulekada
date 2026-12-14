@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Inscrição · Mulekada</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600;700&family=Rye&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="inscricao">
+<main>
+<h2>Inscrição</h2>
+<p>Preencha os dados e enviaremos sua inscrição direto para o WhatsApp da organização.</p>
+<div class="card">
+<form id="form">
+<div class="row">
+<label>Nome completo<input name="nome" required autocomplete="name"></label>
+<label>Data de nascimento<input name="nasc" type="date" required></label>
+</div>
+<div class="row">
+<label>WhatsApp<input name="tel" type="tel" required placeholder="(86) 90000-0000" autocomplete="tel"></label>
+<label>Bairro<input name="bairro" required></label>
+</div>
+<div class="row">
+<label>Função desejada<select name="funcao"><option>Brincante (dançarino/a)</option><option>Casal de noivos</option><option>Marcador/a</option><option>Apoio / produção</option><option>Ainda não sei</option></select></label>
+<label>Já dançou em quadrilha?<select name="exp"><option>Não, será minha primeira vez</option><option>Sim, já dancei</option></select></label>
+</div>
+<label>Responsável (se menor de 18)<input name="resp" placeholder="Nome do responsável"></label>
+<label>Camisa (tamanho)<select name="tam"><option>P</option><option>M</option><option>G</option><option>GG</option></select></label>
+<label>Observações<textarea name="obs" rows="3" placeholder="Alguma restrição, dúvida ou recado?"></textarea></label>
+<button class="btn" type="submit">Enviar pelo WhatsApp</button>
+<p class="note">Seus dados vão apenas na mensagem que você mesmo envia. Nada é guardado neste site.</p>
+<div class="ok" id="ok" role="status"></div>
+</form>
+</div>
+</main>
+<script src="js/config.js"></script>
+<script src="js/layout.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
